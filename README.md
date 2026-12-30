@@ -26,7 +26,7 @@ Screenshots
 Running the Project Locally
 
 1. Clone or download this repository.
-2. Open `Mini OS Project.slnx  in Visual Studio Visual Studio 2022 (17.13+) or Visual Studio 2026.
+2. Open `Mini OS Project.slnx  in Visual Studio Visual Studio 2022 (17.13+) or Visual Studio 2026`.
 3. Make sure the `Microsoft.Web.WebView2` NuGet package is restored.
 4. Make sure the `Storage` folder is set to **Copy if newer** in its file properties so the virtual File Explorer loads properly.
 5. Press **F5** to build and run.
